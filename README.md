@@ -1,6 +1,6 @@
-# Hi, I'm Preston Cobb 👋
+# Hi, I'm Preston Cobb 
 
-Computer Science student at Georgia State University in the Atlanta metro area, focused on software engineering and DevSecOps. I'm building security-minded projects in Python and working through hands-on Kubernetes and Linux labs. I'm seeking Summer 2028 SWE, Cloud/Infrastructure, and Security Engineering internships.
+> Computer Science student at Georgia State University in the Atlanta metro area, focused on software engineering and DevSecOps. I'm building security-minded projects in Python and working through hands-on Kubernetes and Linux labs. I'm seeking Summer 2028 SWE, Cloud/Infrastructure, and Security Engineering internships.
 
 ![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-C8202F?style=flat-square)
 ![Georgia State University](https://img.shields.io/badge/GSU-Computer%20Science-0039A6?style=flat-square)
