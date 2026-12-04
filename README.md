@@ -2,7 +2,7 @@
 
 **Cloud Native & Kubernetes | Cloud Security | AI-Assisted Tooling**
 
-> Incoming Computer Science student at Georgia State University Perimeter College (January 2027) in the Atlanta metro area. I'm working with Docker and Kubernetes and studying for CKAD. I'm seeking Summer 2028 SWE, Cloud/Infrastructure, and Security Engineering internships.
+> Incoming Computer Science student at ***Georgia State University*** (January 2027) in the Atlanta metro area. I'm working with Docker and Kubernetes and studying for CKAD. I'm seeking Summer 2028 SWE, Cloud/Infrastructure, and Security Engineering internships.
 
 ![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-C8202F?style=flat-square)
 ![Georgia State University](https://img.shields.io/badge/GSU-Computer%20Science-0039A6?style=flat-square)
